@@ -1,4 +1,4 @@
-
+no-ban anime card collection Scripts is the best anime card collection Script, featuring anti-ban and aimbot. Safe and powerful for all your needs.
 
 
 
